@@ -1,42 +1,33 @@
-# EnergyCoffee – Energy Consumption Monitoring and Cost Estimation
+# EnergyCoffee
 
-My application is monitoring energy consumption and estimating electricity costs through an interactive dashboard, focuses on backend development, data persistence, business logic, and web application development using Java and Spring technologies.
+EnergyCoffee is a Java-based application for monitoring energy consumption and estimating electricity costs.
+
+The project focuses on backend development, REST APIs, database management, cloud services, and system integration.
 
 ## Features
 
-- **Energy Consumption Tracking** – Record electricity consumption in kWh.
-- **Cost Estimation** – Calculate estimated electricity costs based on recorded consumption.
-- **Consumption Monitoring** – Compare consumption against configurable thresholds.
-- **Dynamic Dashboard** – Display energy consumption information and estimated costs.
-- **Data Persistence** – Store and retrieve energy consumption records.
-- **External Data Integration Practice** – Explore communication with external services as part of backend development.
+- Energy consumption tracking (kWh)
+- Site and meter management
+- Energy cost estimation
+- AI-powered energy analysis
+- REST API development
+- External system integration
 
-### Backend Architecture
+## Technologies
 
-- Java 21
-- Spring Boot 3.4.0
-- Spring Data JPA & Hibernate, Security
-- REST API
+- Java 21, Spring Boot
+- PostgreSQL
+- Spring AI, Ollama
+- C# / ASP.NET Core
+- Microsoft Azure (App Service, Azure SQL, Logic Apps, Blob Storage, Application Insights)
+- Maven, JUnit, Mockito
 
-### Frontend Architecture
+## About
 
-- Thymeleaf
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
+This is an ongoing project where I explore backend development, cloud integration, and practical AI applications.
 
+The planned architecture connects the Java application with a separate C# cost calculator and uses Azure services for cloud hosting, data storage, and workflow automation.
 
-## Project Goals
+## Status
 
-EnergyCoffee is a practical backend development project focused on strengthening skills in:
-
-- Java and Spring Boot application development
-- REST and HTTP concepts
-- Database integration with PostgreSQL
-- Business logic implementation
-- Automated testing
-- External system communication
-
-## Project Status
-
-The application is under active development, with ongoing improvements to backend functionality, testing, and integration capabilities.
+Under active development.
