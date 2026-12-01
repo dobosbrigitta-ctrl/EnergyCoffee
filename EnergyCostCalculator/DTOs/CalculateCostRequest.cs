@@ -12,6 +12,7 @@ public class CalculateCostRequest
     [RegularExpression("^[A-Z]{2}$")]
     public string CountryCode { get; set; } = string.Empty;
 
+    [Required]
     [EnumDataType(typeof(EnergyType))]
-    public EnergyType EnergyType { get; set; }
+    public EnergyType? EnergyType { get; set; }
 }

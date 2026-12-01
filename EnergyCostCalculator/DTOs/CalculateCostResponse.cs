@@ -1,8 +1,12 @@
+using EnergyCostCalculator.Models;
+
 namespace EnergyCostCalculator.DTOs;
 
 public class CalculateCostResponse
 {
     public string CountryCode { get; set; } = string.Empty;
+
+    public EnergyType EnergyType { get; set; }
 
     public decimal ConsumptionKwh { get; set; }
 

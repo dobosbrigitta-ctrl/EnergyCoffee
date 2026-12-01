@@ -19,11 +19,16 @@ public class EnergyCostController : ControllerBase
     [HttpPost("calculate")]
     public IActionResult Calculate([FromBody] CalculateCostRequest request)
     {
+        if (request.EnergyType is not { } energyType)
+        {
+            return BadRequest("EnergyType is required.");
+        }
+
         try
         {
             var response = _energyCostService.Calculate(
                 request.CountryCode,
-                request.EnergyType,
+                energyType,
                 request.ConsumptionKwh);
 
             return Ok(response);
