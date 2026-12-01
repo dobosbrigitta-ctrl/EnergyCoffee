@@ -1,0 +1,6 @@
+@EnergyCostCalculator_HostAddress = http://localhost:5044
+
+GET {{EnergyCostCalculator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
