@@ -42,3 +42,6 @@ azure-logs.zip
 
 ### VS Code ###
 .vscode/
+
+### OpenTelemetry ###
+opentelemetry-javaagent.jar
