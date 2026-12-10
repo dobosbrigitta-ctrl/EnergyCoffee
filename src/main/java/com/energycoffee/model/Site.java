@@ -6,6 +6,9 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Column;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.persistence.OneToMany;
+import java.util.List;
 
 @Entity
 public class Site {
@@ -14,12 +17,19 @@ public class Site {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false)
+    @NotBlank
+    @Column(nullable = false, unique = true, length = 50)
+    private String externalId;
+
+    @NotBlank
+    @Column(nullable = false, length = 100)
     private String name;
 
-    @Column(nullable = false)
+    @NotBlank
+    @Column(nullable = false, length = 100)
     private String city;
 
+    @Column(length = 255)
     private String address;
 
     public Site() {
@@ -27,6 +37,10 @@ public class Site {
 
     public Long getId() {
         return id;
+    }
+
+    public String getExternalId() {
+        return externalId;
     }
 
     public String getName() {
@@ -39,6 +53,17 @@ public class Site {
 
     public String getAddress() {
         return address;
+    }
+
+    public List<Meter> getMeters() {
+        return meters;
+    }
+
+    @OneToMany(mappedBy = "site")
+    private List<Meter> meters;
+
+    public void setExternalId(String externalId) {
+        this.externalId = externalId;
     }
 
     public void setName(String name) {
